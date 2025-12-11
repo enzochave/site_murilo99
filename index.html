@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>TopMotors</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+    }
+    header {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    nav {
+      background-color: #444;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 20px;
+    }
+    .carros {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .carro {
+      background: white;
+      padding: 15px;
+      border-radius: 5px;
+      width: 220px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+    .carro img {
+      width: 100%;
+      border-radius: 5px;
+      margin-bottom: 10px;
+    }
+    .carro button {
+      background-color: #333;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    .carro button:hover {
+      background-color: #555;
+    }
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>TopMotors</h1>
+    <p>Os melhores carros para você!</p>
+  </header>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="sobre.html">Sobre</a>
+    <a href="detalhes.html">Detalhes</a>
+    <a href="contato.html">Contato</a>
+    
+  </nav>
+  <section>
+    <h2>Carros em destaque</h2>
+    <div class="carros">
+      <div class="carro">
+        <h3>Carro Esportivo</h3>
+        <img src="https://supervisao.com/wp-content/uploads/2024/08/Super-Visao-Melhores-carros-esportivos-2023-para-comprar-Autores-Grupo-S2-Marketing-Freepik.jpg" alt="Carro Esportivo">
+        <p>Velocidade e estilo.</p>
+        <button onclick="window.location.href='pagamento.html'">Comprar</button>
+
+      </div>
+      <div class="carro">
+        <h3>SUV Familiar</h3>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiX3kssoKOe0zj-5QorFMungW2amiFQWZMmw&s" alt="SUV Familiar">
+        <p>Conforto e espaço.</p>
+        <button onclick="window.location.href='pagamento.html'">Comprar</button>
+
+      </div>
+      <div class="carro">
+        <h3>Carro Econômico</h3>
+        <img src="https://cdn.motor1.com/images/mgl/bg67zl/s3/renault-kwid-intense-2023.jpg" alt="Carro Econômico">
+        <p>Economia e praticidade.</p>
+        <button onclick="window.location.href='pagamento.html'">Comprar</button>
+
+      </div>
+      <div class="carro">
+        <h3>Picape Potente</h3>
+        <img src="https://www.chevrolet.com.br/content/dam/chevrolet/south-america/brazil/portuguese/index/cars/cars-landing/12-images/z71.jpg?imwidth=960" alt="Picape Potente">
+        <p>Força e versatilidade.</p>
+        <button onclick="window.location.href='pagamento.html'">Comprar</button>
+
+      </div>
+      <div class="carro">
+        <h3>Conversível Luxo</h3>
+        <img src="https://cdn.shopify.com/s/files/1/0853/0663/8612/files/Top_10_carros_esportivos_de_luxo-bugatti-la-voiture-noire_600x600.webp?v=1746035192" alt="Conversível Luxo">
+        <p>Elegância e liberdade.</p>
+        <button onclick="window.location.href='pagamento.html'">Comprar</button>
+
+      </div>
+    </div>
+  </section>
+  <footer>
+    <p>&copy; 2025 TopMotors</p>
+  </footer>
+</body>
+</html>
